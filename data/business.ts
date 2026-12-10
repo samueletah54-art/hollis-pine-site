@@ -17,8 +17,8 @@ export const BIZ = {
   phone,
   phoneHref: `+1${digits(phone).slice(-10)}`,
   email: pick(process.env.NEXT_PUBLIC_EMAIL, "hello@williamandco.example"),
-  /** Separate address lines with "|" in NEXT_PUBLIC_ADDRESS, e.g. "12 Mill Rd|Boone, NC 28607" */
-  address: pick(process.env.NEXT_PUBLIC_ADDRESS, "1 Orchard Lane|Your Town, ST 00000").split("|").map((l) => l.trim()).filter(Boolean),
+  /** No public street address is shown until a real one is set. Separate address lines with "|" in NEXT_PUBLIC_ADDRESS, e.g. "12 Mill Rd|Boone, NC 28607" */
+  address: pick(process.env.NEXT_PUBLIC_ADDRESS, "").split("|").map((l) => l.trim()).filter(Boolean),
   hours: [
     // Opening hours are not confirmed. Set NEXT_PUBLIC_HOURS (e.g. "Monday to Saturday, 9 am to 5 pm Eastern") once they are.
     ["Phone and email", pick(process.env.NEXT_PUBLIC_HOURS, "Call or email us any time")],
@@ -28,4 +28,7 @@ export const BIZ = {
 };
 
 /** True while any contact detail is still the placeholder. Used to warn in the server log at build time. */
+/** True until a real email is set (NEXT_PUBLIC_EMAIL). While true, the placeholder address is never shown to visitors. */
+export const EMAIL_IS_PLACEHOLDER = BIZ.email.endsWith(".example");
+
 export const BIZ_IS_PLACEHOLDER = BIZ.email.endsWith(".example") || BIZ.phone.includes("555");

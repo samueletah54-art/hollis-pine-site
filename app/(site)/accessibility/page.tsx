@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import DocPage from "@/components/DocPage";
-import { BIZ } from "@/data/business";
+import { BIZ, EMAIL_IS_PLACEHOLDER } from "@/data/business";
 
 export const metadata: Metadata = {
   title: "Accessibility",
@@ -26,7 +26,7 @@ export default function Accessibility() {
         <li>Some product photos are still to come and show a plain block meanwhile.</li>
       </ul>
       <h2>Tell us if something is hard</h2>
-      <p>Email <a href={`mailto:${BIZ.email}`}>{BIZ.email}</a> or call <a href={`tel:${BIZ.phoneHref}`}>{BIZ.phone}</a>. We'll fix it, or take your order by phone. You can also use the <Link href="/contact">contact form</Link>.</p>
+      <p>{!EMAIL_IS_PLACEHOLDER && <>Email <a href={`mailto:${BIZ.email}`}>{BIZ.email}</a> or </>}Call <a href={`tel:${BIZ.phoneHref}`}>{BIZ.phone}</a>. We'll fix it, or take your order by phone. You can also use the <Link href="/contact">contact form</Link>.</p>
     </DocPage>
   );
 }

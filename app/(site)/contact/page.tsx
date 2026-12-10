@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ContactForm from "@/components/ContactForm";
 import Divider from "@/components/Divider";
-import { BIZ } from "@/data/business";
+import { BIZ, EMAIL_IS_PLACEHOLDER } from "@/data/business";
 
 export const metadata: Metadata = {
   title: "Contact and opening hours",
@@ -19,8 +19,8 @@ export default function Contact() {
         <div className="md:col-span-5">
           <dl className="border-t-[3px] border-double border-bark/60">
             <div className="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[8rem_minmax(0,1fr)] gap-4 py-4 border-b rule"><dt className="label text-bark pt-0.5">Phone</dt><dd><a href={`tel:${BIZ.phoneHref}`} className="underline underline-offset-4">{BIZ.phone}</a></dd></div>
-            <div className="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[8rem_minmax(0,1fr)] gap-4 py-4 border-b rule"><dt className="label text-bark pt-0.5">Email</dt><dd className="break-words"><a href={`mailto:${BIZ.email}`} className="underline underline-offset-4">{BIZ.email}</a></dd></div>
-            <div className="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[8rem_minmax(0,1fr)] gap-4 py-4 border-b rule"><dt className="label text-bark pt-0.5">Address</dt><dd>{BIZ.address.map((l) => (<span key={l} className="block">{l}</span>))}</dd></div>
+            {!EMAIL_IS_PLACEHOLDER && <div className="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[8rem_minmax(0,1fr)] gap-4 py-4 border-b rule"><dt className="label text-bark pt-0.5">Email</dt><dd className="break-words"><a href={`mailto:${BIZ.email}`} className="underline underline-offset-4">{BIZ.email}</a></dd></div>}
+            {BIZ.address.length > 0 && <div className="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[8rem_minmax(0,1fr)] gap-4 py-4 border-b rule"><dt className="label text-bark pt-0.5">Address</dt><dd>{BIZ.address.map((l) => (<span key={l} className="block">{l}</span>))}</dd></div>}
             {BIZ.hours.map(([k, v]) => (
               <div key={k} className="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[8rem_minmax(0,1fr)] gap-4 py-4 border-b rule"><dt className="label text-bark pt-0.5">{k}</dt><dd>{v}</dd></div>
             ))}
