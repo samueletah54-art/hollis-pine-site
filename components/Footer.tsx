@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BIZ } from "@/data/business";
+import { BIZ, EMAIL_IS_PLACEHOLDER } from "@/data/business";
 import Divider from "./Divider";
 import Newsletter from "./Newsletter";
 import Snow from "./SnowLazy";
@@ -16,9 +16,9 @@ export default function Footer() {
           <div className="md:col-span-4">
             <Image src="/brand/william-co-wordmark.webp" alt="William &amp; Co. Christmas Boutique. The magic of Christmas, beautifully curated. Est. 2026." width={1200} height={565} sizes="(min-width:768px) 22rem, 80vw" className="w-full max-w-[22rem] h-auto" />
             <address className="not-italic mt-6 text-cream/85 text-sm leading-relaxed">
-              {BIZ.address.map((l) => (<span key={l} className="block">{l}</span>))}
+              {BIZ.address.length > 0 ? BIZ.address.map((l) => (<span key={l} className="block">{l}</span>)) : <span className="block">Shipping across the U.S.</span>}
               <span className="block mt-1"><a href={`tel:${BIZ.phoneHref}`} className="tap underline underline-offset-4">{BIZ.phone}</a></span>
-              <span className="block"><a href={`mailto:${BIZ.email}`} className="tap underline underline-offset-4">{BIZ.email}</a></span>
+              {!EMAIL_IS_PLACEHOLDER && <span className="block"><a href={`mailto:${BIZ.email}`} className="tap underline underline-offset-4">{BIZ.email}</a></span>}
             </address>
             <dl className="mt-5 text-sm text-cream/85 space-y-1">
               {BIZ.hours.map(([k, v]) => (<div key={k}><dt className="label text-straw inline">{k}: </dt><dd className="inline">{v}</dd></div>))}

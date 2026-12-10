@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import DocPage from "@/components/DocPage";
-import { BIZ } from "@/data/business";
+import { BIZ, EMAIL_IS_PLACEHOLDER } from "@/data/business";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
@@ -39,10 +39,10 @@ export default function Privacy() {
       <p>This site uses your browser's local storage for your cart. It does not use advertising cookies.</p>
 
       <h2>Your choices</h2>
-      <p>You can ask us to show you, correct or delete what we hold about you. Email <a href={`mailto:${BIZ.email}`}>{BIZ.email}</a>. We keep order records for as long as the law requires for tax.</p>
+      <p>You can ask us to show you, correct or delete what we hold about you. {EMAIL_IS_PLACEHOLDER ? <>Call {BIZ.phone}.</> : <>Email <a href={`mailto:${BIZ.email}`}>{BIZ.email}</a>.</>} We keep order records for as long as the law requires for tax.</p>
 
       <h2>Contact</h2>
-      <p>{BIZ.name}, {BIZ.address.join(", ")}. <a href={`mailto:${BIZ.email}`}>{BIZ.email}</a>.</p>
+      <p>{BIZ.name}{BIZ.address.length > 0 ? `, ${BIZ.address.join(", ")}` : ""}. {EMAIL_IS_PLACEHOLDER ? BIZ.phone : <a href={`mailto:${BIZ.email}`}>{BIZ.email}</a>}.</p>
       <p className="text-sm text-muted">Last updated: when the client approves this text.</p>
     </DocPage>
   );

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import DocPage from "@/components/DocPage";
-import { BIZ } from "@/data/business";
+import { BIZ, EMAIL_IS_PLACEHOLDER } from "@/data/business";
 
 export const metadata: Metadata = {
   title: "Terms of sale",
@@ -38,7 +38,7 @@ export default function Terms() {
       <p>These terms are governed by the laws of the state where {BIZ.name} is based.</p>
 
       <h2>Contact</h2>
-      <p><a href={`mailto:${BIZ.email}`}>{BIZ.email}</a>, {BIZ.phone}</p>
+      <p>{!EMAIL_IS_PLACEHOLDER && <><a href={`mailto:${BIZ.email}`}>{BIZ.email}</a>, </>}{BIZ.phone}</p>
     </DocPage>
   );
 }

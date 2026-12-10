@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import DocPage from "@/components/DocPage";
-import { BIZ } from "@/data/business";
+import { BIZ, EMAIL_IS_PLACEHOLDER } from "@/data/business";
 
 export const metadata: Metadata = {
   title: "Returns and guarantee",
@@ -15,7 +15,7 @@ export default function Returns() {
       <h2 className="!mt-0">A live tree arrives damaged</h2>
       <ol>
         <li>Photograph the tree and the box within 48 hours of delivery.</li>
-        <li>Email <a href={`mailto:${BIZ.email}`}>{BIZ.email}</a> with your order number and the photos.</li>
+        <li>{EMAIL_IS_PLACEHOLDER ? <>Call <a href={`tel:${BIZ.phoneHref}`}>{BIZ.phone}</a> or use our <Link href="/contact">contact form</Link></> : <>Email <a href={`mailto:${BIZ.email}`}>{BIZ.email}</a></>} with your order number and the photos.</li>
         <li>We replace it while we have trees, or refund you in full. You do not need to send the tree back.</li>
       </ol>
       <p>Needle drop is not damage. A fir sheds its inner needles in the first few days. See the <Link href="/care">care guide</Link>.</p>
