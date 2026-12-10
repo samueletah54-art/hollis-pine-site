@@ -12,7 +12,7 @@ Set these in the Vercel dashboard as `NEXT_PUBLIC_BUSINESS_NAME`, `NEXT_PUBLIC_P
 - [ ] Street address (currently "1 Orchard Lane, Your Town, ST 00000") [`data/business.ts`]
 - [ ] Phone number (currently a fake 555 number) [`data/business.ts`]
 - [ ] Email address (currently `hello@hollisandpine.example`) [`data/business.ts`, `lib/mail.ts`, `.env`]
-- [ ] Opening hours: "Monday to Saturday, 8 am to 5 pm Eastern"; farm gate "closed to visitors" [`data/business.ts`]
+- [ ] Opening hours: now just "Call or email us any time" until you confirm real hours. Set `NEXT_PUBLIC_HOURS` [`data/business.ts`]
 - [ ] Real domain, set as `NEXT_PUBLIC_SITE_URL` [Vercel project settings]
 
 ## 2. History and "who we are" claims
@@ -112,3 +112,11 @@ Visible dashed **TODO** tags mark copy you must confirm. When everything below i
 - [ ] **Policy pages** carry a TODO banner and need real content and a lawyer's review: Shipping (`/delivery`), Returns and guarantee (`/returns`), Privacy (`/privacy`), Terms (`/terms`).
 - [ ] **Business identity** still placeholder in the footer and policies (section 1): address "1 Orchard Lane", phone "(555) 010-0142", email "hello@hollisandpine.example". Set the `NEXT_PUBLIC_*` variables.
 - [ ] **Real domain:** set `NEXT_PUBLIC_SITE_URL` so the Open Graph image, sitemap and structured data use it.
+
+## 13. William & Co. rebrand and phone number
+
+- The site now uses the **William & Co. Christmas Boutique** logos (`public/brand/`), name, tagline "The Magic of Christmas, Beautifully Curated" and "Est. 2026", all taken from the logo files supplied. Favicon and social-share image are made from the emblem.
+- Phone number **(607) 282-2507** is the default in `data/business.ts` (header, hero, sticky mobile Call button, footer, contact, checkout, structured data). Override with `NEXT_PUBLIC_PHONE` if needed.
+- [ ] **Email** is still a placeholder (`hello@williamandco.example`) and the **street address** is still "1 Orchard Lane". Set `NEXT_PUBLIC_EMAIL` and `NEXT_PUBLIC_ADDRESS`.
+- [ ] **Old farm / family claims.** The About page was rewritten to say only what the logo says. Other pages and product data still mention farms in Oregon and North Carolina and "ships from" origins (see section 2). Confirm or remove them [`data/products.ts`, `app/(site)/delivery`, `faq`, `care`].
+- [ ] The visible TODO tags are hidden on the live production site automatically. They still show on previews.

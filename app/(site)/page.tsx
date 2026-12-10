@@ -9,6 +9,7 @@ import Photo from "@/components/Photo";
 import ProductTile from "@/components/ProductTile";
 import HeroPhoto from "@/components/HeroPhoto";
 import FactStrip from "@/components/FactStrip";
+import BrandBand from "@/components/BrandBand";
 import TrustSection from "@/components/TrustSection";
 import Reviews from "@/components/Reviews";
 import SizePriceList from "@/components/SizePriceList";
@@ -41,6 +42,7 @@ export default function Home() {
             <p className="mt-7 text-lg max-w-[44ch]">We cut each tree after you order it, wrap it wet, and put it on a truck to your door. Most people have it in a few days.</p>
             <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
               <Link href="/shop" className="btn btn-primary">Shop trees</Link>
+              <a href={`tel:${BIZ.phoneHref}`} className="tap underline underline-offset-[6px] decoration-gold decoration-[3px] font-medium">Call {BIZ.phone}</a>
               <Link href="/business" className="tap underline underline-offset-[6px] decoration-gold decoration-[3px] font-medium">Buying for a business?</Link>
             </div>
           </div>
@@ -49,6 +51,8 @@ export default function Home() {
       </section>
 
       <FactStrip />
+
+      <BrandBand />
 
       {/* SIZES AND PRICES */}
       <section className="mx-auto max-w-[60rem] px-5 md:px-10 pt-24 md:pt-32" aria-labelledby="prices">

@@ -4,7 +4,7 @@ import { BIZ } from "@/data/business";
   Email through Resend (https://resend.com).
     RESEND_API_KEY        required to actually send. Without it, messages are written to the server log.
     QUOTE_TO_EMAIL        where the team receives forms (defaults to the business email)
-    QUOTE_FROM_EMAIL      a sender on a domain verified in Resend, e.g. "Hollis & Pine <orders@yourdomain.com>"
+    QUOTE_FROM_EMAIL      a sender on a domain verified in Resend, e.g. "William & Co. <orders@yourdomain.com>"
     RESEND_AUDIENCE_ID    optional: newsletter signups are added to this Resend audience
 */
 const from = () => process.env.QUOTE_FROM_EMAIL || `${BIZ.name} <onboarding@resend.dev>`;

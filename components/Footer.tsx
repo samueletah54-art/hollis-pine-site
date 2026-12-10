@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { BIZ } from "@/data/business";
 import Divider from "./Divider";
@@ -13,7 +14,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[88rem] px-5 md:px-10 pt-16 pb-10">
         <div className="grid md:grid-cols-12 gap-x-12 gap-y-12">
           <div className="md:col-span-4">
-            <p className="serif text-3xl">Hollis <i>&amp;</i> Pine</p>
+            <Image src="/brand/william-co-wordmark.webp" alt="William &amp; Co. Christmas Boutique. The magic of Christmas, beautifully curated. Est. 2026." width={1200} height={565} sizes="(min-width:768px) 22rem, 80vw" className="w-full max-w-[22rem] h-auto" />
             <address className="not-italic mt-6 text-cream/85 text-sm leading-relaxed">
               {BIZ.address.map((l) => (<span key={l} className="block">{l}</span>))}
               <span className="block mt-1"><a href={`tel:${BIZ.phoneHref}`} className="tap underline underline-offset-4">{BIZ.phone}</a></span>

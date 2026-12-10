@@ -5,7 +5,7 @@ import { BIZ } from "@/data/business";
 
 export const metadata: Metadata = {
   title: "Terms of sale",
-  description: "The terms that apply when you buy trees, wreaths and other products from Hollis & Pine Tree Co.",
+  description: "The terms that apply when you buy trees, wreaths and other products from William & Co. Christmas Boutique",
   alternates: { canonical: "/terms" },
 };
 

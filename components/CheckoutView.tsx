@@ -6,6 +6,7 @@ import { useCart } from "./CartProvider";
 import { money } from "@/lib/catalog";
 import { savings as savingsOf } from "@/lib/pricing";
 import { pastOrderBy } from "@/lib/delivery";
+import { BIZ } from "@/data/business";
 
 export default function CheckoutView() {
   const { priced, lines, subtotal, shipping, ready } = useCart();
@@ -40,7 +41,7 @@ export default function CheckoutView() {
         <div>
           <h2 className="label text-bark mb-3">2. Delivery</h2>
           <p className="text-[.95rem] text-ink/85 max-w-[52ch]">You'll enter your shipping address on the next screen. We ship to the 48 contiguous states. Live items ship Monday through Wednesday.</p>
-          {pastOrderBy() && <p className="text-sale font-semibold mt-3">Our December 12 order-by date has passed. Call (555) 010-0142 before ordering and we'll tell you if it can still arrive by Christmas.</p>}
+          {pastOrderBy() && <p className="text-sale font-semibold mt-3">Our December 12 order-by date has passed. Call {BIZ.phone} before ordering and we'll tell you if it can still arrive by Christmas.</p>}
           <label htmlFor="co-note" className="label block mt-6 mb-1">Delivery note or gift message (optional)</label>
           <textarea id="co-note" rows={3} maxLength={300} value={note} onChange={(e) => setNote(e.target.value)} className="field resize-y" placeholder={hasLive ? "Preferred week, gate code, a message for the card." : "Anything we should know."} />
         </div>
