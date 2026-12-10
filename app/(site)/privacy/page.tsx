@@ -4,7 +4,7 @@ import { BIZ } from "@/data/business";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
-  description: "What personal information Hollis & Pine collects when you order, how we use it, and who we share it with.",
+  description: "What personal information William & Co. Christmas Boutique collects when you order, how we use it, and who we share it with.",
   alternates: { canonical: "/privacy" },
 };
 

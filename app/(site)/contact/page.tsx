@@ -6,7 +6,7 @@ import { BIZ } from "@/data/business";
 
 export const metadata: Metadata = {
   title: "Contact and opening hours",
-  description: "Phone, email, address and opening hours for Hollis & Pine Tree Co. We answer the phone Monday to Saturday.",
+  description: "Phone, email, address and opening hours for William & Co. Christmas Boutique Call (607) 282-2507 or send us a message.",
   alternates: { canonical: "/contact" },
 };
 

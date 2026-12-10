@@ -19,9 +19,10 @@ export default function TrustSection() {
         <div>
           <h3 className="serif-text text-3xl">Our guarantee</h3>
           <p className="mt-3 max-w-[48ch]">
+            If something is not right with your order, call us or read our returns page.{" "}
             <Todo>write the guarantee: what is covered, how long customers have to report a problem, and whether you replace or refund.</Todo>
           </p>
-          <p className="mt-3"><Link href="/returns" className="underline underline-offset-[6px] decoration-gold decoration-[3px] font-medium">Returns and guarantee</Link></p>
+          <p className="mt-3 flex flex-wrap items-center gap-x-6"><a href={`tel:${BIZ.phoneHref}`} className="tap underline underline-offset-[6px] decoration-gold decoration-[3px] font-medium">Call {BIZ.phone}</a><Link href="/returns" className="tap underline underline-offset-[6px] decoration-gold decoration-[3px] font-medium">Returns and guarantee</Link></p>
         </div>
         <div>
           <h3 className="serif-text text-3xl">Where we deliver</h3>

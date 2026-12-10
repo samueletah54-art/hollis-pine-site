@@ -17,7 +17,7 @@ export default function DlHeader() {
     <header className="sticky top-0 z-40 bg-[var(--dl-cream)] border-b border-[#2b2118]/15">
       <div className="dl-wrap flex items-center justify-between h-16 md:h-20">
         <Link href="/tree-delivery" className="serif-dl text-2xl md:text-[1.75rem] text-[var(--dl-green)] min-h-11 inline-flex items-center" aria-label="Hollis & Pine Tree Co., home">
-          Hollis <i>&amp;</i> Pine
+          William <i>&amp;</i> Co.
         </Link>
         <nav aria-label="Main" className="hidden md:flex items-center gap-8">
           {nav.map((n) => (

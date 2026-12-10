@@ -14,7 +14,7 @@ import { BIZ } from "@/data/business";
 import type { Product } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "Fresh-cut Christmas trees delivered to your door | Hollis & Pine",
+  title: "Fresh-cut Christmas trees delivered to your door | William & Co. Christmas Boutique",
   description: "Fraser, Balsam and Nordmann firs cut the week they ship, to the 48 contiguous states. See when your tree would arrive, then order.",
   alternates: { canonical: "/tree-delivery" },
 };

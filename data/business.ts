@@ -7,18 +7,21 @@
 const pick = (v: string | undefined, fallback: string) => (v || "").trim() || fallback;
 const digits = (s: string) => s.replace(/\D/g, "");
 
-const phone = pick(process.env.NEXT_PUBLIC_PHONE, "(555) 010-0142");
+const phone = pick(process.env.NEXT_PUBLIC_PHONE, "(607) 282-2507");
 
 export const BIZ = {
-  name: pick(process.env.NEXT_PUBLIC_BUSINESS_NAME, "Hollis & Pine Tree Co."),
+  /** Short brand line from the logo. */
+  tagline: "The Magic of Christmas, Beautifully Curated",
+  est: "2026",
+  name: pick(process.env.NEXT_PUBLIC_BUSINESS_NAME, "William & Co. Christmas Boutique"),
   phone,
   phoneHref: `+1${digits(phone).slice(-10)}`,
-  email: pick(process.env.NEXT_PUBLIC_EMAIL, "hello@hollisandpine.example"),
+  email: pick(process.env.NEXT_PUBLIC_EMAIL, "hello@williamandco.example"),
   /** Separate address lines with "|" in NEXT_PUBLIC_ADDRESS, e.g. "12 Mill Rd|Boone, NC 28607" */
   address: pick(process.env.NEXT_PUBLIC_ADDRESS, "1 Orchard Lane|Your Town, ST 00000").split("|").map((l) => l.trim()).filter(Boolean),
   hours: [
-    ["Phone and email", pick(process.env.NEXT_PUBLIC_HOURS, "Monday to Saturday, 8 am to 5 pm Eastern")],
-    ["Farm gate", "Closed to visitors. We ship."],
+    // Opening hours are not confirmed. Set NEXT_PUBLIC_HOURS (e.g. "Monday to Saturday, 9 am to 5 pm Eastern") once they are.
+    ["Phone and email", pick(process.env.NEXT_PUBLIC_HOURS, "Call or email us any time")],
   ] as [string, string][],
   orderBy: pick(process.env.NEXT_PUBLIC_ORDER_BY, "December 12"),
   liveShipDays: "Monday, Tuesday and Wednesday",

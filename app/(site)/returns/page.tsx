@@ -37,7 +37,7 @@ export default function Returns() {
       <p>Refunds go back to the card used for the order. Shipping is refunded when the item arrived damaged or was wrong. For change-of-mind returns of artificial trees, the return label is paid by us for orders over $250, otherwise it is deducted from the refund.</p>
 
       <h2>Questions</h2>
-      <p>Call {BIZ.phone}, {BIZ.hours[0][1].toLowerCase()}. Or <Link href="/contact">write to us</Link>.</p>
+      <p>Call <a href={`tel:${BIZ.phoneHref}`}>{BIZ.phone}</a>. Or <Link href="/contact">write to us</Link>.</p>
     </DocPage>
   );
 }

@@ -24,7 +24,7 @@ export default function ProductPage({ p }: { p: Product }) {
     name: p.name,
     description: p.description,
     sku: p.slug,
-    brand: { "@type": "Brand", name: "Hollis & Pine" },
+    brand: { "@type": "Brand", name: "William & Co. Christmas Boutique" },
     image: p.images.map((i) => SITE.url + i.src),
     url: SITE.url + urlFor(p),
     ...(prices.length

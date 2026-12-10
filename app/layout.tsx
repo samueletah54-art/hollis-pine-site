@@ -24,8 +24,8 @@ const instrument = localFont({ src: "./fonts/instrument-sans-latin-wght-normal.w
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: "Hollis & Pine Tree Co. | Fresh-cut Christmas trees shipped across the U.S.", template: "%s | Hollis & Pine" },
-  description: "Fraser, Balsam and Noble firs cut to order and shipped fresh to your door. Pre-lit artificial trees, and big trees for hotels, shops and town squares.",
+  title: { default: "William & Co. Christmas Boutique | Fresh-cut Christmas trees shipped across the U.S.", template: "%s | William & Co." },
+  description: "The magic of Christmas, beautifully curated. Fraser, Balsam and Noble firs cut to order and shipped fresh to your door, pre-lit artificial trees, and big trees for hotels, shops and town squares. Call (607) 282-2507.",
   openGraph: { type: "website", siteName: SITE.name, locale: "en_US" },
   alternates: { canonical: "/" },
 };
