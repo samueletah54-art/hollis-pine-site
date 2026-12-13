@@ -1,0 +1,21 @@
+{
+  "app": {
+    "[project]/app/_not-found/page": [],
+    "[project]/app/about/page": [],
+    "[project]/app/business/page": [],
+    "[project]/app/care/page": [],
+    "[project]/app/cart/page": [],
+    "[project]/app/checkout/page": [],
+    "[project]/app/checkout/success/page": [],
+    "[project]/app/contact/page": [],
+    "[project]/app/extras/[slug]/page": [],
+    "[project]/app/faq/page": [],
+    "[project]/app/page": [],
+    "[project]/app/shipping-returns/page": [],
+    "[project]/app/shop/page": [],
+    "[project]/app/trees/[slug]/page": []
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

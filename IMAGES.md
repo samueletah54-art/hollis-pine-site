@@ -41,3 +41,21 @@ Put these in `public/images/` (JPG, ~2000px on the long edge, 4:5 for products, 
 - `wreath.jpg`
 
 Share image (Open Graph) is generated automatically in `app/opengraph-image.tsx`.
+
+## Decorations
+- `christmas-ribbons.jpg`
+- `candy-canes.jpg`
+- `snowflake-ornaments.jpg`
+- `christmas-balls.jpg`
+- `angel-tree-topper.jpg`
+- `christmas-garland.jpg`
+- `decorative-bows.jpg`
+- `miniature-gift-boxes.jpg`
+- `pine-cones.jpg`
+- `glitter-decorations.jpg`
+- `icicle-ornaments.jpg`
+- `christmas-stockings.jpg`
+- `reindeer-ornaments.jpg`
+- `santa-claus-ornaments.jpg`
+- `snowman-ornaments.jpg`
+- `wreath-decoration-kit.jpg`

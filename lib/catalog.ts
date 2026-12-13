@@ -27,7 +27,7 @@ export const categoryLabel: Record<Product["category"], string> = {
   live: "Live-cut",
   artificial: "Artificial",
   commercial: "Commercial",
-  addon: "Stands, wreaths & extras",
+  addon: "Decorations, stands & extras",
 };
 
 export type HeightBucket = "under6" | "6-7" | "7-8" | "8plus";
@@ -51,7 +51,7 @@ export const roomLabels = ["living room", "entryway", "small space", "lobby", "k
 
 export const related = (p: Product, n = 4): Product[] => {
   const wanted: Product["addonKind"][] =
-    p.category === "live" ? ["stand", "skirt", "care", "bags", "wreath"] : p.category === "artificial" ? ["bulbs", "skirt", "stand", "wreath"] : ["stand", "garland", "wreath"];
+    p.category === "live" ? ["stand", "decor", "skirt", "care", "bags", "wreath"] : p.category === "artificial" ? ["decor", "bulbs", "skirt", "stand", "wreath"] : ["stand", "garland", "wreath"];
   const picks = products.filter((x) => x.category === "addon" && x.slug !== p.slug && wanted.includes(x.addonKind));
   picks.sort((a, b) => wanted.indexOf(a.addonKind) - wanted.indexOf(b.addonKind));
   if (p.category === "addon") {

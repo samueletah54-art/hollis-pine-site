@@ -5,6 +5,7 @@ import { useState } from "react";
 import { useCart } from "./CartProvider";
 import { money } from "@/lib/catalog";
 import { pastOrderBy } from "@/lib/delivery";
+import PaymentMethods from "./PaymentMethods";
 
 export default function CheckoutView() {
   const { priced, lines, subtotal, shipping, ready } = useCart();
@@ -45,7 +46,8 @@ export default function CheckoutView() {
         </div>
         <div>
           <h2 className="label text-berry mb-3">3. Pay</h2>
-          <p className="text-[.95rem] text-ink/85 max-w-[52ch]">Payment happens on Stripe's secure page. We never see your card number. Sales tax is added there where it applies.</p>
+          <p className="text-[.95rem] text-ink/85 max-w-[52ch]">Pay with Apple Pay, Cash App, or from your Bank of America account. Payment happens on a secure page, and we never see your card or bank details. Sales tax is added there where it applies.</p>
+          <PaymentMethods className="mt-4" />
           <button className="btn btn-primary mt-6 w-full sm:w-auto" disabled={busy}>{busy ? "Taking you to Stripe…" : `Continue to payment · ${money(subtotal + shipping)}`}</button>
           {err && <p role="alert" className="mt-4 text-berry">{err}</p>}
         </div>

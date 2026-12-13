@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/trees/layout,_N_T_/trees/[slug]/layout,_N_T_/trees/[slug]/page,_N_T_/trees/concolor-fir"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/trees/$d$slug/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/a606bc4558c03efa3115d0bf6b346a553a75c1472a28534575410059541ca01f/$/trees/concolor-fir",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/trees/[slug]/page"
+    },
+    "isFallback": false
+  }
+}

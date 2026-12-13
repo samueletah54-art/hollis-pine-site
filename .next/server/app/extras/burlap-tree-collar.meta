@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/extras/layout,_N_T_/extras/[slug]/layout,_N_T_/extras/[slug]/page,_N_T_/extras/burlap-tree-collar"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/extras/$d$slug/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/cac21f19643e694870543279241322d5489347b89bf4206d71525275ee0d87ad/$/extras/burlap-tree-collar",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/extras/[slug]/page"
+    },
+    "isFallback": false
+  }
+}
