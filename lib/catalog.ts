@@ -27,7 +27,7 @@ export const categoryLabel: Record<Product["category"], string> = {
   live: "Live-cut",
   artificial: "Artificial",
   commercial: "Commercial",
-  addon: "Stands, wreaths & extras",
+  addon: "Decorations, stands & extras",
 };
 
 export type HeightBucket = "under6" | "6-7" | "7-8" | "8plus";

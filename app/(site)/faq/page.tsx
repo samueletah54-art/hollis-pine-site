@@ -11,6 +11,10 @@ export const metadata: Metadata = {
 };
 
 const groups: { title: string; items: [string, React.ReactNode, string][] }[] = [
+  { title: "Paying and decorations", items: [
+    ["How can I pay?", <>We accept Apple Pay, Cash App and Bank of America. Choose your method on the secure payment page at checkout.</>, "We accept Apple Pay, Cash App and Bank of America. Choose your method on the secure payment page at checkout."],
+    ["Do you sell ornaments and decorations?", <>Yes. Ribbons, candy canes, snowflakes, Christmas balls, angel toppers, garlands, bows, mini gift boxes, pine cones, glitter decorations, icicles, stockings, reindeer, Santa and snowman ornaments, and wreath decoration kits. Find them under extras in the shop.</>, "Yes. Ribbons, candy canes, snowflakes, Christmas balls, angel toppers, garlands, bows, mini gift boxes, pine cones, glitter decorations, icicles, stockings, reindeer, Santa and snowman ornaments, and wreath decoration kits. Find them under extras in the shop."],
+  ]},
   { title: "Watering", items: [
     ["How much water does a tree need?", <>A six-foot tree drinks about a quart a day, and more in the first two days. Check the stand every morning. Never let the water fall below the cut.</>, "A six-foot tree drinks about a quart a day, and more in the first two days. Check the stand every morning. Never let the water fall below the cut."],
     ["Do I need to cut the trunk when it arrives?", <>Yes. Saw a half inch straight across the base, even though we cut it before shipping. Then stand it in water within four hours. After that, the sap seals the cut.</>, "Yes. Saw a half inch straight across the base. Then stand it in water within four hours. After that, the sap seals the cut."],

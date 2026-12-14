@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BIZ, EMAIL_IS_PLACEHOLDER } from "@/data/business";
 import Divider from "./Divider";
 import Newsletter from "./Newsletter";
+import PaymentMethods from "./PaymentMethods";
 import Snow from "./SnowLazy";
 import Lights from "./Lights";
 
@@ -23,6 +24,7 @@ export default function Footer() {
             <dl className="mt-5 text-sm text-cream/85 space-y-1">
               {BIZ.hours.map(([k, v]) => (<div key={k}><dt className="label text-straw inline">{k}: </dt><dd className="inline">{v}</dd></div>))}
             </dl>
+            <PaymentMethods dark className="mt-6" />
           </div>
 
           <nav aria-label="Footer" className="md:col-span-5 grid grid-cols-2 gap-8 text-sm">
@@ -30,6 +32,7 @@ export default function Footer() {
               <li className="label text-straw mb-3">Shop</li>
               <li><Link href="/shop?type=live" className="hover:underline">Live-cut trees</Link></li>
               <li><Link href="/shop?type=artificial" className="hover:underline">Artificial trees</Link></li>
+              <li><Link href="/shop?type=addon" className="hover:underline">Ornaments and decorations</Link></li>
               <li><Link href="/shop?type=addon" className="hover:underline">Stands and wreaths</Link></li>
               <li><Link href="/business" className="hover:underline">For business</Link></li>
               <li><Link href="/sizes" className="hover:underline">Size guide</Link></li>
